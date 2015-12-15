@@ -8,7 +8,7 @@ SDL 뿐 아니라 확장 라이브러리인 [SDL_image](https://github.com/alley
 ## 목록
 * [빌드 환경설정](https://github.com/alleysark/SDL2_Tizen/wiki/%EB%B9%8C%EB%93%9C-%ED%99%98%EA%B2%BD%EC%84%A4%EC%A0%95)
 * [SDL RPM packaging](https://github.com/alleysark/SDL2_Tizen/wiki/SDL-RPM-packaging)
-* Simple SDL 예제
+* [Simple SDL 예제](https://github.com/alleysark/SDL2_Tizen/wiki/Simple-SDL-%EC%98%88%EC%A0%9C)
 * SDL_image / SDL_mixer / SDL_ttf
 
 ----------
