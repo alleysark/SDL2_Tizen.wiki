@@ -4,7 +4,7 @@
 [SDL_ttf 페이지](https://www.libsdl.org/projects/SDL_ttf/)에서 소스를 받아 압축을 푼다.
 
 	$ wget https://www.libsdl.org/projects/SDL_ttf/release/SDL2_ttf-2.0.12.tar.gz
-	$ tar xvzf SDL2_ttf-2.0.12.tar
+	$ tar xvzf SDL2_ttf-2.0.12.tar.gz
 
 #### spec 파일 수정
 spec 파일의 수정사항은 SDL_image와 크게 다르지 않다. 먼저 필요한 패키지 목록을 작성해준다. 
