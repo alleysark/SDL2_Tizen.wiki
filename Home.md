@@ -13,9 +13,16 @@ SDL 뿐 아니라 확장 라이브러리인 [SDL_image](https://github.com/alley
 * [SDL_mixer](https://github.com/alleysark/SDL2_Tizen/wiki/SDL_mixer-RPM-Packaging)
 * [SDL_ttf](https://github.com/alleysark/SDL2_Tizen/wiki/SDL_ttf-RPM-Packaging)
 * [Static library 빌드 및 사용](https://github.com/alleysark/SDL2_Tizen/wiki/SDL-static-library-build)
-
 ----------
 
+## SDL2 Tizen을 사용한 프로젝트
+기존 SDL 라이브러리를 사용해 제작된 두 프로젝트를 Tizen TM1에 포팅하였다. SMC의 경우 SDL2 외에도 CEGUI 라이브러리가 사용되었다. 
+
+* [Secret Maryo Chronicles](https://bitbucket.org/grayish/smc-tizen/wiki/Home)
+    * [CEGUI 0.8.4 for Tizen](https://github.com/rubric4b/cegui-0.8.4-tizen)
+* [Astro Menace](https://bitbucket.org/alleysark/astromenace_tizen/wiki/Home)
+
+----------
 ## SDL RPM Packaging시 장단점
 SDL을 GBS를 이용하여 패키징하는것은 SDL을 EFL에 맞춰 타이젠용으로 포팅하는것과 분명한 차이가 있으며, 정상적인 포팅 과정이라 하긴 힘들다. 이런식으로 SDL 어플리케이션을 만들 시 다음과 같은 문제점이 있다.
 
