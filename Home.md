@@ -13,6 +13,7 @@ SDL 뿐 아니라 확장 라이브러리인 [SDL_image](https://github.com/alley
 * [SDL_mixer](https://github.com/alleysark/SDL2_Tizen/wiki/SDL_mixer-RPM-Packaging)
 * [SDL_ttf](https://github.com/alleysark/SDL2_Tizen/wiki/SDL_ttf-RPM-Packaging)
 * [Static library 빌드 및 사용](https://github.com/alleysark/SDL2_Tizen/wiki/SDL-static-library-build)
+
 ----------
 
 ## SDL2 Tizen을 사용한 프로젝트
